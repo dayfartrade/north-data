@@ -1,13 +1,13 @@
 {
   "product_name": "FAR Weekly Gold Read",
-  "status": "BETA",
+  "status": "SHADOW",
   "operator": "FAR",
   "since_utc": "2026-07-22T12:06:48.413223+00:00",
-  "resolved_calls": 3,
+  "resolved_calls": 4,
   "wins": 1,
-  "losses": 2,
-  "win_rate_pct": 33.3,
-  "cumulative_return_pct": 4.86,
+  "losses": 3,
+  "win_rate_pct": 25.0,
+  "cumulative_return_pct": 1.59,
   "history": [
     {
       "type": "call",
@@ -509,7 +509,49 @@
       "pre_reg_ref": "2026-07-22_far_weekly_gold_read_prereg.md",
       "confidence_disclaimer": "BETA - 1 of 6 pre-registration tests narrowly missed (training-period Sharpe 0.48 vs 0.50). Live tracking is the final check. Size positions accordingly.",
       "performance_sent": true,
-      "telegram_sent": true
+      "telegram_sent": true,
+      "outcome": {
+        "result": "resolved",
+        "exit_price": 3653.93,
+        "exit_reason": "friday_close",
+        "net_return_pct": -3.272,
+        "resolved_utc": "2026-11-30T03:08:03.193976+00:00"
+      },
+      "resolve_sent": true
+    },
+    {
+      "type": "call",
+      "signal_date_utc": "2026-11-27T00:00:00+00:00",
+      "week_of": "2026-11-30",
+      "week_end": "2026-12-04",
+      "direction": "FLAT",
+      "instrument": "GC (Gold Futures) or GLD ETF",
+      "signal_components": {
+        "M20_pct": -5.695,
+        "M60_pct": -17.527,
+        "MA10_above_MA40": false,
+        "RY_chg_20d_bps": 13.0
+      },
+      "price_trend_tape": {
+        "pct_1y": -0.1322,
+        "pct_6mo": -0.181,
+        "pct_3mo": -0.155,
+        "unavailable": []
+      },
+      "current_price": 3653.93,
+      "atr_20d": 108.88,
+      "published_utc": "2026-11-30T03:08:03.348202+00:00",
+      "pre_reg_ref": "2026-07-22_far_weekly_gold_read_prereg.md",
+      "confidence_disclaimer": "NORTH v1 failed its pre-registered training test (training-period Sharpe 0.29 against a 0.50 target and a 0.30 retire line); it runs in shadow while a new rule is tested.",
+      "message": "Shadow week. No call is offered.",
+      "flat_reason": "Shadow week, no call. NORTH v1 failed its pre-registered training test, so its weekly read is recorded and graded but not offered as a call.",
+      "flat_reason_code": "shadow",
+      "shadow_mode": true,
+      "shadow_direction": "SHORT",
+      "shadow_reason": "Shadow week, no call. NORTH v1 failed its pre-registered training test, so its weekly read is recorded and graded but not offered as a call.",
+      "performance_sent": true,
+      "telegram_sent": true,
+      "outcome": null
     }
   ]
 }
