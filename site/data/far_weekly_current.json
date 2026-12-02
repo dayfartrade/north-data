@@ -30,5 +30,10 @@
   "shadow_reason": "Shadow week, no call. NORTH v1 failed its pre-registered training test, so its weekly read is recorded and graded but not offered as a call.",
   "performance_sent": true,
   "telegram_sent": true,
-  "outcome": null
+  "outcome": null,
+  "primary_risk": {
+    "sentence": "No position this week. Primary risk is missing a directional move that develops without our M20/M60/MA/RY setup.",
+    "severity": "low",
+    "trigger": null
+  }
 }

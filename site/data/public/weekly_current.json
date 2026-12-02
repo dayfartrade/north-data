@@ -1,0 +1,18 @@
+{
+  "call_id": "north-v1-2026-11-30",
+  "direction": "FLAT",
+  "engine": "NORTH",
+  "levels": null,
+  "payload_hash": "0xcfd9466e362e4497ecb6e45b064b773c47b831c5d2f70a99b67e6793f849fd7c",
+  "payload_hash_written": "backfill",
+  "published_utc": "2026-11-30T03:08:03.348202+00:00",
+  "range": null,
+  "result": null,
+  "schema_version": 1,
+  "sentence": "Shadow week, no call. The weekly read is recorded and graded but not offered as a call.",
+  "shadow_direction": "SHORT",
+  "state": "shadow",
+  "week_end": "2026-12-04",
+  "week_label": "2026-W49",
+  "week_start": "2026-11-30"
+}
